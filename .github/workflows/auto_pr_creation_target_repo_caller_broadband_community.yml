@@ -11,6 +11,7 @@ on:
       - develop
       - support/dunfell
       - 'support/*.*.*'
+      - feature/auto-manifest-update
 
 jobs:
   call_auto_pr_workflow:
